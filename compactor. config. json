@@ -1,0 +1,8 @@
+{
+  "appId": "com.famapp.wallet",
+  "appName": "FamApp",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
