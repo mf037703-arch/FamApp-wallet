@@ -1,5 +1,5 @@
 
-name: Build and Deploy APK
+name: Build and Deploy apk
 on:
   push:
     branches:
