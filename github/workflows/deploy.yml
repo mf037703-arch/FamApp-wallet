@@ -2,7 +2,7 @@
 name: Build and Deploy apk
 on:
   push:
-    branches: [main]
+    branches:[main]
 
       - main
 jobs:
